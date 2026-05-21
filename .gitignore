@@ -1,0 +1,47 @@
+# PowerShell
+*.ps1~
+*.psm1~
+
+# Azure credentials and sensitive data
+*.publishsettings
+*.azurePubxml
+*.creds
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Test results
+TestResults/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
